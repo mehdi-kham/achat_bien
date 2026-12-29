@@ -586,6 +586,9 @@ def formulaire_bien(hyp: Hypotheses) -> None:
         saisie_texte("Nom ou adresse", "nom", placeholder="3 pièces rue Oberkampf")
     with b:
         saisie_texte("Lien de l'annonce", "lien", placeholder="https://…")
+        lien = (st.session_state.formulaire.get("lien") or "").strip()
+        if lien.startswith("http://") or lien.startswith("https://"):
+            st.markdown(f"[Ouvrir l'annonce]({lien})")
     a, b, c, d = st.columns(4)
     with a:
         saisie_liste(
@@ -1177,6 +1180,7 @@ def page_biens() -> None:
         lignes.append(
             {
                 "Bien": r["nom"],
+                "Lien": r.get("lien") or "",
                 "Arr.": ordinal(r["arrondissement"]) if r.get("arrondissement") else "—",
                 "Surface": f"{float(r['surface']):.0f} m²" if r.get("surface") else "—",
                 "Prix": eur(r["prix"]) if r.get("prix") else "—",
@@ -1189,7 +1193,14 @@ def page_biens() -> None:
                 "Tient sur 25 ans": "—" if r.get("incomplet") else ("Oui" if r["tient_25"] else "Non"),
             }
         )
-    st.dataframe(pd.DataFrame(lignes), hide_index=True, width="stretch")
+    st.dataframe(
+        pd.DataFrame(lignes),
+        hide_index=True,
+        width="stretch",
+        column_config={
+            "Lien": st.column_config.LinkColumn("Lien", display_text="Ouvrir l'annonce"),
+        },
+    )
     st.download_button(
         "Télécharger le comparatif (CSV)",
         data=pd.DataFrame(lignes).to_csv(index=False).encode("utf-8"),
@@ -1211,6 +1222,10 @@ def page_biens() -> None:
     st.subheader("Ouvrir ou supprimer")
     libelles = {b["id"]: b.get("nom") or "Sans nom" for b in biens}
     choix = st.selectbox("Bien", list(libelles), format_func=lambda i: libelles[i])
+    bien_choisi = next((x for x in biens if x.get("id") == choix), None)
+    lien_choisi = ((bien_choisi or {}).get("lien") or "").strip()
+    if lien_choisi.startswith("http://") or lien_choisi.startswith("https://"):
+        st.markdown(f"[Ouvrir l'annonce]({lien_choisi})")
     a, b = st.columns(2)
     if a.button("Ouvrir dans l'analyse", type="primary", width="stretch"):
         st.session_state.pending_bien_id = choix

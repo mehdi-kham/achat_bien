@@ -888,9 +888,13 @@ def nouveau_bien_vide() -> dict:
 def resume_bien(bien: dict, profil: Profil, hyp: Hypotheses) -> dict:
     """Ligne de comparaison pour la liste des biens enregistrés."""
     nom = bien.get("nom") or "Sans nom"
+    lien = (bien.get("lien") or "").strip()
+    if lien in {"", "n/q", "N/A", "-"}:
+        lien = ""
     base = {
         "id": bien.get("id"),
         "nom": nom,
+        "lien": lien,
         "arrondissement": bien.get("arrondissement"),
         "surface": bien.get("surface") or 0,
         "prix": bien.get("prix") or 0,
