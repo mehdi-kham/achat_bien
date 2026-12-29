@@ -339,5 +339,689 @@
     ],
     "id": "d30bd027-abb2-46f8-a460-fe5740ee7c2e",
     "cree_le": "2026-12-29"
+  },
+  {
+    "a_une_offre": false,
+    "prix_vise": 0.0,
+    "travaux": 0.0,
+    "nom": "4 pièces mairie du 18e — 78,5 m²",
+    "lien": "https://www.jinka.fr/ad/9c580108-6ad1-4093-b117-5d4a1f3df0a1",
+    "notes": "IAD Vincent Huillet, réf. 2180301. Surface habitable 78,46 m² (Jinka affiche 80 m²). 3e étage d'un immeuble de 6 niveaux. Construit en 1970 selon IAD ; le DPE Jinka indique 1900. Ascenseur non mentionné. Toutes les pièces donnent sur cour intérieure. Au calme. Rafraîchissement à prévoir. Deux caves. Charges 2 160 €/an. Taxe foncière non indiquée. Honoraires vendeur. DPE E. Copropriété 155 lots, pas de procédure.",
+    "arrondissement": 18,
+    "surface": 78.46,
+    "etage": 3,
+    "ascenseur": false,
+    "dernier_etage": false,
+    "immeuble": "Années 1950-1980",
+    "etat": "À rafraîchir",
+    "dpe": "E",
+    "luminosite": "Sombre / sur cour étroite",
+    "nuisances": "Très calme (cour, rue calme)",
+    "exterieur": "Aucun",
+    "cave": true,
+    "local_velo": false,
+    "parking": false,
+    "prix": 780000.0,
+    "charges_connues": true,
+    "charges": 2160.0,
+    "taxe_connue": false,
+    "taxe": 0.0,
+    "checklist": [
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      }
+    ],
+    "id": "3c9738a5-3227-451f-a434-4c9150bd974a",
+    "cree_le": "2026-12-29"
+  },
+  {
+    "a_une_offre": false,
+    "prix_vise": 0.0,
+    "travaux": 0.0,
+    "nom": "4 pièces avenue de Clichy — 79,6 m²",
+    "lien": "https://www.jinka.fr/ad/4c5091ef-f933-4ba0-b287-60cdc14c6e60?alert_id=36ce4a91292c8600413e5017def89508&utm_source=jinka_app&utm_medium=share&utm_campaign=ad_share",
+    "notes": "Junot Abbesses. Surface habitable 79,56 m² (Jinka affiche 80 m²). 2e étage / 5 avec ascenseur. Bon état, lumineux, exposition ouest / nord-ouest. Hauteur sous plafond 2,80 m. Cave. Charges 3 800 €/an. Taxe foncière 1 200 €/an. Honoraires vendeur. DPE E. Immeuble 1800, 5 étages. Pas de procédure.",
+    "arrondissement": 18,
+    "surface": 79.56,
+    "etage": 2,
+    "ascenseur": true,
+    "dernier_etage": false,
+    "immeuble": "Ancien standard (avant 1950)",
+    "etat": "Bon état",
+    "dpe": "E",
+    "luminosite": "Lumineuse",
+    "nuisances": "Normal",
+    "exterieur": "Aucun",
+    "cave": true,
+    "local_velo": false,
+    "parking": false,
+    "prix": 760000.0,
+    "charges_connues": true,
+    "charges": 3800.0,
+    "taxe_connue": true,
+    "taxe": 1200.0,
+    "checklist": [
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      }
+    ],
+    "id": "2203705a-182f-4904-be9b-988f343e0136",
+    "cree_le": "2026-12-29"
+  },
+  {
+    "a_une_offre": false,
+    "prix_vise": 0.0,
+    "travaux": 0.0,
+    "nom": "Duplex rue des Petits Hôtels — 66,4 m² Carrez",
+    "lien": "https://www.jinka.fr/ad/81875aa7-695d-48ad-853c-6e6431f7c0d5?alert_id=36ce4a91292c8600413e5017def89508&utm_source=jinka_app&utm_medium=share&utm_campaign=ad_share",
+    "notes": "Connexion Immobilier, réf. 87499463. 66,40 m² Carrez, 97,89 m² au sol, 76,90 m² pondérés. Jinka affiche 98 m² : surface Carrez retenue. Duplex 5e et 6e / 6, sans ascenseur. Traversant, calme, vue toits. À rafraîchir. DPE F, simulation vers D. Grande cave. Charges 1 716 €/an. Taxe foncière 1 027 €/an. Prix 670 000 € honoraires acquéreur inclus (640 000 € hors honoraires). Annonce en ligne depuis octobre, déjà baissée de 700 000 €.",
+    "arrondissement": 10,
+    "surface": 66.4,
+    "etage": 5,
+    "ascenseur": false,
+    "dernier_etage": true,
+    "immeuble": "Ancien standard (avant 1950)",
+    "etat": "À rafraîchir",
+    "dpe": "F",
+    "luminosite": "Très lumineuse / traversante / vue dégagée",
+    "nuisances": "Très calme (cour, rue calme)",
+    "exterieur": "Aucun",
+    "cave": true,
+    "local_velo": false,
+    "parking": false,
+    "prix": 670000.0,
+    "charges_connues": true,
+    "charges": 1716.0,
+    "taxe_connue": true,
+    "taxe": 1027.0,
+    "checklist": [
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      }
+    ],
+    "id": "2d09c597-711f-45ef-8041-a5bf395d6d74",
+    "cree_le": "2026-12-29"
+  },
+  {
+    "a_une_offre": false,
+    "prix_vise": 0.0,
+    "travaux": 0.0,
+    "nom": "5 pièces Saint-Vincent-de-Paul — 82 m²",
+    "lien": "https://www.seloger.com/annonce/achat/ile-de-france/paris-75/paris-75000/26WJTE2KA438?utm_medium=mobile-app&utm_source=sl-android-phone&utm_campaign=on-site_message-sharing&utm_content=cdp&utm_term=sharing",
+    "notes": "Cabinet Fabre d'Eglantine. 5 pièces, 4 chambres, 82 m². 1er étage / 6 avec ascenseur. Pierre de taille / haussmannien, parquet, moulures, cheminées. Traversant, sans vis-à-vis, belle vue. Pas de balcon. Cave. Exposition nord. DPE D. Charges 2 772 €/an. Taxe foncière non indiquée. Prix 695 000 € honoraires acquéreur inclus (680 000 € hors honoraires). Copropriété 36 lots, pas de procédure. Année 1900. État non indiqué explicitement : « bon standing » retenu comme bon état.",
+    "arrondissement": 10,
+    "surface": 82.0,
+    "etage": 1,
+    "ascenseur": true,
+    "dernier_etage": false,
+    "immeuble": "Pierre de taille / haussmannien",
+    "etat": "Bon état",
+    "dpe": "D",
+    "luminosite": "Très lumineuse / traversante / vue dégagée",
+    "nuisances": "Normal",
+    "exterieur": "Aucun",
+    "cave": true,
+    "local_velo": false,
+    "parking": false,
+    "prix": 695000.0,
+    "charges_connues": true,
+    "charges": 2772.0,
+    "taxe_connue": false,
+    "taxe": 0.0,
+    "checklist": [
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      }
+    ],
+    "id": "1252f71e-1557-42e1-84d9-f9d7eff1990a",
+    "cree_le": "2026-12-29"
   }
 ]
