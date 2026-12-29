@@ -168,5 +168,176 @@
     ],
     "id": "eb20d8e9-90ed-43c9-8f69-c7dce73c8e60",
     "cree_le": "2026-11-08"
+  },
+  {
+    "nom": "4 pièces mairie du 10e — 88 m² Carrez",
+    "lien": "https://www.jinka.fr/ad/f0fa9269-d9b8-49cc-a4b3-46b510931464",
+    "notes": "Fredélion Saint-Martin, réf. 10359. Jinka affiche 86 m² ; l'annonce donne 88 m² Carrez (90 m² au sol) : surface Carrez retenue. 2e étage sans ascenseur, bel immeuble ancien, année indiquée 1800. Traversant Est-Ouest. Bon état, habitable tel quel. Deux caves. Jinka indique balcon/terrasse ; les photos montrent surtout des garde-corps, extérieur noté petit balcon. Charges 2 160 €/an. Taxe foncière non indiquée. Honoraires à la charge du vendeur. Copropriété de 19 lots, pas de procédure. Ravalement récent. DPE D (217 kWh/m².an).",
+    "arrondissement": 10,
+    "surface": 88.0,
+    "etage": 2,
+    "ascenseur": false,
+    "dernier_etage": false,
+    "immeuble": "Pierre de taille / haussmannien",
+    "etat": "Bon état",
+    "dpe": "D",
+    "luminosite": "Très lumineuse / traversante / vue dégagée",
+    "nuisances": "Normal",
+    "exterieur": "Petit balcon / loggia",
+    "cave": true,
+    "local_velo": false,
+    "parking": false,
+    "prix": 740000.0,
+    "a_une_offre": false,
+    "prix_vise": 0.0,
+    "travaux": 0.0,
+    "charges_connues": true,
+    "charges": 2160.0,
+    "taxe_connue": false,
+    "taxe": 0.0,
+    "checklist": [
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      },
+      {
+        "statut": "À faire",
+        "notes": ""
+      }
+    ],
+    "id": "d30bd027-abb2-46f8-a460-fe5740ee7c2e",
+    "cree_le": "2026-12-29"
   }
 ]
